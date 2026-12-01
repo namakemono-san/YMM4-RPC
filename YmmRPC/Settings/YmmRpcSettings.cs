@@ -7,7 +7,7 @@ namespace YmmRPC.Settings;
 public class YmmRpcSettings : SettingsBase<YmmRpcSettings>, INotifyPropertyChanged
 {
     public override SettingsCategory Category => SettingsCategory.None;
-    public override string Name => "YMM4 Discord RPC";
+    public override string Name => "YMM4 RPC";
     public override bool HasSettingView => true;
     public override object SettingView => new YmmRpcSettingsView();
 

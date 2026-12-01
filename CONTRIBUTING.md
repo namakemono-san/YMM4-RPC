@@ -1,4 +1,4 @@
-## How to contribute to YMM-RPC
+## How to contribute to YMM4 RPC
 
 ### **Did you find a bug?**
 
@@ -35,5 +35,5 @@
 * Email is reserved **only** for security-related reports.
   Please do not use email for general questions, discussions, or support.
 
-YMM-RPC is maintained as an open source project.
+YMM4 RPC is maintained as an open source project.  
 Thank you for your interest and contributions.

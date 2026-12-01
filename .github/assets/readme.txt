@@ -1,18 +1,33 @@
-◆ YMM-RPC
+◆ YMM4 RPC
 
-YMM-RPC は、YukkuriMovieMaker4（以下、YMM4）と Discord の Rich Presence を連携させるプラグインです。
+YMM4 RPC は、YukkuriMovieMaker4（以下、YMM4）と Discord の Rich Presence を連携させるプラグインです。
 YMM4 上で作業している状態を、Discord クライアント上のステータスとして表示できるようになります。
 
-■ 動作確認済みバージョン
+◆ 動作確認済みバージョン
 
-- YukkuriMovieMaker v4.48.0.3
-- YukkuriMovieMaker v4.48.0.3 Lite
+- YukkuriMovieMaker v4.58.0.0
+- YukkuriMovieMaker v4.58.0.0 Lite
 
-■ 前提条件
+◆ 前提条件
 
 - Discord のデスクトップアプリケーションが起動していること
 
-■ トラブルシューティング
+◆ インストール
+
+YmmRPC.ymme をダブルクリックしてください。
+
+◆ 使い方
+
+YMM4 の設定に「YMM4 RPC」が追加されます。
+
+- プラグインを有効化: オフにすると、Discord にステータスを表示しません
+- プロジェクト名を表示: オフにすると、プロジェクト名を表示しません
+- カスタムステータス: 有効にすると、テキスト・画像・ボタン（最大 2 つ）を自由に設定できます
+
+テキストとホバーテキストに {project} と書くと、編集中のプロジェクトのファイル名に
+置き換わります。
+
+◆ トラブルシューティング
 
 - Discord にステータスが表示されない場合
     - Discord が起動していることを確認してください。
@@ -23,6 +38,10 @@ YMM4 上で作業している状態を、Discord クライアント上のステ�
     - インストール時にエラーが発生していなかったか再度確認してください。
     - 必要に応じて YMM4 を再起動してみてください。
 
-■ 開発・貢献
+◆ 開発・貢献
 
-- 不具合報告や機能要望は Issue にて受け付けています。
+不具合報告、質問、機能要望は GitHub Issues にて受け付けています。
+
+◆ ライセンス
+
+MIT License（同梱の LICENSE を参照してください）

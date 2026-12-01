@@ -12,12 +12,14 @@ namespace YmmRPC;
 [PluginDetails(AuthorName = "namakemono-san", ContentId = "")]
 public class YmmRpcPlugin : IPlugin, IDisposable
 {
-    public string Name => "YMM-RPC";
+    public string Name => "YMM4 RPC";
 
     private const string ClientIdLite = "1455192227734098075";
     private const string ClientIdNormal = "1353376132732420136";
-    private const string Version = "1.0.0";
     private const int UpdateIntervalMs = 15000;
+
+    private static readonly string Version =
+        typeof(YmmRpcPlugin).Assembly.GetName().Version?.ToString(3) ?? string.Empty;
 
     private static readonly Lock Lock = new();
     private static DiscordRpcClient? _client;
@@ -49,8 +51,8 @@ public class YmmRpcPlugin : IPlugin, IDisposable
             Logger = new ConsoleLogger { Level = LogLevel.Warning }
         };
 
-        newClient.OnReady += (_, e) => Console.WriteLine($"[YMM-RPC] Connected: {e.User.Username}");
-        newClient.OnError += (_, e) => Console.WriteLine($"[YMM-RPC] Error: {e.Message}");
+        newClient.OnReady += (_, e) => Console.WriteLine($"[YMM4 RPC] Connected: {e.User.Username}");
+        newClient.OnError += (_, e) => Console.WriteLine($"[YMM4 RPC] Error: {e.Message}");
 
         lock (Lock)
         {
@@ -72,7 +74,7 @@ public class YmmRpcPlugin : IPlugin, IDisposable
         }
         catch (Exception ex)
         {
-            Console.WriteLine($"[YMM-RPC] Failed to initialize client: {ex.Message}");
+            Console.WriteLine($"[YMM4 RPC] Failed to initialize client: {ex.Message}");
             lock (Lock)
             {
                 _client = null;
@@ -122,7 +124,7 @@ public class YmmRpcPlugin : IPlugin, IDisposable
         }
         catch (Exception ex)
         {
-            Console.WriteLine($"[YMM-RPC] Update error: {ex.Message}");
+            Console.WriteLine($"[YMM4 RPC] Update error: {ex.Message}");
         }
     }
 
@@ -223,7 +225,7 @@ public class YmmRpcPlugin : IPlugin, IDisposable
             Assets = new Assets
             {
                 LargeImageKey = "icon",
-                LargeImageText = $"YMM-RPC v{Version}"
+                LargeImageText = $"YMM4 RPC v{Version}"
             },
             Timestamps = new Timestamps { Start = _startTime }
         };

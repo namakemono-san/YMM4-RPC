@@ -40,7 +40,7 @@
           </Grid>
 
           <Grid>
-            <GroupBox Header="YMM RPC プラグインについて" HorizontalAlignment="Stretch" Margin="8">
+            <GroupBox Header="YMM4 RPC プラグインについて" HorizontalAlignment="Stretch" Margin="8">
               <StackPanel>
                 <TextBlock Margin="2" TextWrapping="Wrap">ゆっくりMovieMaker4 を Discord の Rich Presence に表示するプラグインです。</TextBlock>
                 <TextBlock Margin="2" TextWrapping="Wrap">本プラグインに関する不具合は Discord や YMM4 本体の開発者ではなく、なまけもの（namakemono-san）までご連絡ください。</TextBlock>
