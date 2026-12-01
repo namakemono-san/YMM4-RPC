@@ -1,6 +1,6 @@
-# YMM-RPC
+# YMM4 RPC
 
-**YMM-RPC** は、**YukkuriMovieMaker4**（以下、YMM4）と **Discord** の Rich Presence を連携させるプラグインです。  
+**YMM4 RPC** は、**YukkuriMovieMaker4**（以下、YMM4）と **Discord** の Rich Presence を連携させるプラグインです。  
 YMM4 上で作業している状態を、Discord クライアント上のステータスとして表示できるようになります。
 
 ## 動作確認済みバージョン

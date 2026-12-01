@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in YMM-RPC, please report it privately.
+If you discover a security vulnerability in YMM4 RPC, please report it privately.
 
 **Do not open GitHub Issues for security-related problems.**
 
