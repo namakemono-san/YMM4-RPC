@@ -18,7 +18,7 @@ When reporting a security issue, please include:
 
 Email is reserved **only** for security-related reports.
 
-Do not use this email address for bug reports, feature requests, questions,
+Do not use this email address for bug reports, feature requests, questions,  
 or general support. All non-security communication must go through GitHub Issues.
 
 ## Scope
@@ -33,5 +33,5 @@ Non-security bugs should be reported via GitHub Issues.
 
 ## Disclosure
 
-Please allow reasonable time for the issue to be reviewed and addressed
+Please allow reasonable time for the issue to be reviewed and addressed  
 before making any information public.
