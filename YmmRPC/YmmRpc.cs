@@ -16,8 +16,10 @@ public class YmmRpcPlugin : IPlugin, IDisposable
 
     private const string ClientIdLite = "1455192227734098075";
     private const string ClientIdNormal = "1353376132732420136";
-    private const string Version = "1.0.0";
     private const int UpdateIntervalMs = 15000;
+
+    private static readonly string Version =
+        typeof(YmmRpcPlugin).Assembly.GetName().Version?.ToString(3) ?? string.Empty;
 
     private static readonly Lock Lock = new();
     private static DiscordRpcClient? _client;
