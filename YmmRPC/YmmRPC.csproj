@@ -1,47 +1,45 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
-    <PropertyGroup>
-        <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
-        <UseWPF>true</UseWPF>
-        <RootNamespace>YmmRPC</RootNamespace>
-        <ImplicitUsings>enable</ImplicitUsings>
-        <Nullable>enable</Nullable>
-        <DebugType>none</DebugType>
-        <DebugSymbols>false</DebugSymbols>
-        <GenerateDependencyFile>false</GenerateDependencyFile>
-        <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
-        <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    </PropertyGroup>
-    
-    <ItemGroup Condition="Exists('$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll')">
-        <Reference Include="YukkuriMovieMaker.Plugin"
-                   HintPath="$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll"
-                   Private="false" ExcludeAssets="runtime" />
-        <Reference Include="YukkuriMovieMaker.Controls"
-                   HintPath="$(YMM4_PATH)\YukkuriMovieMaker.Controls.dll"
-                   Private="false" ExcludeAssets="runtime" />
-    </ItemGroup>
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <OutDir>$(MSBuildThisFileDirectory)..\build\$(Configuration)\</OutDir>
+    <UsesYmm4>true</UsesYmm4>
+  </PropertyGroup>
 
-    <ItemGroup Condition="!Exists('$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll')">
-        <Reference Include="YukkuriMovieMaker.Plugin"
-                   HintPath="..\libs\YukkuriMovieMaker.Plugin.dll"
-                   Private="false" ExcludeAssets="runtime" />
-        <Reference Include="YukkuriMovieMaker.Controls"
-                   HintPath="..\libs\YukkuriMovieMaker.Controls.dll"
-                   Private="false" ExcludeAssets="runtime" />
-    </ItemGroup>
-    
-    <ItemGroup>
-        <PackageReference Include="DiscordRichPresence" Version="1.2.1.24" />
-        
-        <PackageReference Include="Costura.Fody" Version="5.7.0">
-            <PrivateAssets>all</PrivateAssets>
-        </PackageReference>
-        
-        <PackageReference Include="Fody" Version="6.8.2">
-            <PrivateAssets>all</PrivateAssets>
-            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-        </PackageReference>
-    </ItemGroup>
-    
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <DebugType>portable</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' != 'Debug'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="YukkuriMovieMaker.Plugin" HintPath="$(YMM4_PATH)\YukkuriMovieMaker.Plugin.dll" Private="false" ExcludeAssets="runtime" />
+    <Reference Include="YukkuriMovieMaker.Controls" HintPath="$(YMM4_PATH)\YukkuriMovieMaker.Controls.dll" Private="false" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DiscordRichPresence" Version="1.2.1.24" />
+
+    <PackageReference Include="Costura.Fody" Version="5.7.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+
+    <PackageReference Include="Fody" Version="6.8.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
 </Project>
