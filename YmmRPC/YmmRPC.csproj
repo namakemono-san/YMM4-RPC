@@ -43,4 +43,12 @@
     </PackageReference>
   </ItemGroup>
 
+  <Target Name="ExcludeEmbeddedFromPublish" AfterTargets="ComputeFilesToPublish">
+    <ItemGroup>
+      <ResolvedFileToPublish
+        Remove="@(ResolvedFileToPublish)"
+        Condition="'%(Filename)' == 'DiscordRPC' Or '%(Filename)' == 'Newtonsoft.Json'" />
+    </ItemGroup>
+  </Target>
+
 </Project>
