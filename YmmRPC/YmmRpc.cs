@@ -5,6 +5,7 @@ using System.Windows;
 using DiscordRPC;
 using DiscordRPC.Logging;
 using YukkuriMovieMaker.Plugin;
+using YukkuriMovieMaker.Plugin.Update;
 using YmmRPC.Settings;
 
 namespace YmmRPC;
@@ -13,6 +14,8 @@ namespace YmmRPC;
 public class YmmRpcPlugin : IPlugin, IDisposable
 {
     public string Name => "YMM4 RPC";
+
+    public IPluginUpdater? Updater { get; } = new GitHubReleasesPluginUpdater<YmmRpcPlugin>("namakemono-san", "YMM4-RPC");
 
     private const string ClientIdLite = "1455192227734098075";
     private const string ClientIdNormal = "1353376132732420136";
