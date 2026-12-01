@@ -5,8 +5,8 @@ YMM4 上で作業している状態を、Discord クライアント上のステ�
 
 ## 動作確認済みバージョン
 
-- YukkuriMovieMaker v4.48.0.3
-- YukkuriMovieMaker v4.48.0.3 Lite
+- YukkuriMovieMaker v4.58.0.0
+- YukkuriMovieMaker v4.58.0.0 Lite
 
 ## 前提条件
 
